@@ -1,0 +1,103 @@
+Database 
+--------
+It is an organized collection of related data. it can be easily manipulated.
+
+Relational Database Management Systems 
+----------------------------------------
+>> Ex: MySQL, PostgreSQL...
+>> Stores data in form of Tables(rows, columns).
+>> SQL is needed.
+
+NoSQL DBMS 
+-----------
+>> Ex: MongoDb.....
+>> Data stored in form of documents (Ex: BSON --> Binary JSON)
+>> SQL not needed.
+
+MySQL 
+-------
+>> open Source DBMS.
+
+Database ---> Table1, Table2... --> Data
+(Schema)
+
+Entity --> Real time Object (Table is gonna be about)
+Attributes --> informations about the table.
+
+Table Name --> columns.
+
+Entity --> animals
+attributes --> name, color, gender.
+
+Table --> animalInfo
+columns ---> animalId, name, color, gender
+
+SQL ---> Structured Query Language.
+--------------------------------------
+Syntax 
+-----------
+>> It is case-insensitive.(a=A).
+SELECT * FROM tbname;
+select * from tbname;
+>> Deleimiter is ;
+
+Datatypes 
+----------
+Numeric Datatypes 
+------------------
+INT --> whole numbers.
+FLOAT --> decimals.
+BIGINT --> large whole numbers.
+DOUBLE --> large decimals.
+
+String Datatypes 
+------------------
+CHAR(n) --> fixed length char string. Ex: char(5) --> "hello", "hi", "priyanka", "hi hi"
+VARCHAR(n) --> variable length char string. Ex: varchar(5) --> "hi", "hello".
+TEXT --> paragraph.
+
+Boolean Datatypes 
+-------------------
+BOOLEAN --> 1 or 0
+
+Date and Time 
+---------------
+DATE --> "yyyy-mm-dd" Ex: "2026-07-06"
+TIME --> "HH:MM:SS" Ex: "12:00:00"
+DATETIME
+
+Keys and Constraints 
+----------------------
+Primary key --> No null values, No duplicates. To identify each records uniquely.
+
+Queries:
+---------
+To create a new Database --> CREATE DATABSE dbName;
+To Select a DB --> USE dbname;
+To create a Table --> CREATE TABLE tbname (
+    col1 dt constraints,
+    col2 dt,
+    col3
+    .
+    .
+)
+
+CRUD
+-----
+CREATE 
+READ 
+UPDATE 
+DELETE
+
+
+students 
+------------
+name    age   id(pk)
+-------------------
+ken     22    1
+ben     44    2
+quen    33    3
+naveen  21    4
+ken     33    5
+
+update id=5 34
